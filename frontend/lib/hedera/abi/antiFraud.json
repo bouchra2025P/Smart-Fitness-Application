@@ -1,0 +1,26 @@
+[
+  {
+    "inputs": [
+      {
+        "name": "user",
+        "type": "address"
+      },
+      {
+        "name": "steps",
+        "type": "uint256"
+      },
+      {
+        "name": "pressure",
+        "type": "uint256"
+      }
+    ],
+    "name": "validateSteps",
+    "outputs": [
+      {
+        "type": "bool"
+      }
+    ],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+]

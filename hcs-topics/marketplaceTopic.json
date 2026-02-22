@@ -1,0 +1,15 @@
+{
+  "topicName": "HederaFit_Marketplace",
+  "description": "Index décentralisé des produits du marketplace",
+  "schema": {
+    "type": "PRODUCT_EVENT",
+    "event": "ADD | UPDATE | PURCHASE",
+    "productId": "number",
+    "name": "string",
+    "ipfsHash": "string",
+    "price": "number",
+    "stock": "number",
+    "partner": "string",
+    "timestamp": "number"
+  }
+}

@@ -1,0 +1,4 @@
+﻿.next/types/app/(auth)/Login/page.ts(2,24): error TS2306: File 'C:/Users/HP/OneDrive - EDGE Business School/Bureau/hederafit/frontend/app/(auth)/Login/page.js' is not a module.
+.next/types/app/(auth)/Login/page.ts(5,29): error TS2306: File 'C:/Users/HP/OneDrive - EDGE Business School/Bureau/hederafit/frontend/app/(auth)/Login/page.js' is not a module.
+components/bluetooth/ConnectShoes.tsx(52,34): error TS2339: Property 'value' does not exist on type 'EventTarget'.
+components/bluetooth/ConnectShoes.tsx(60,34): error TS2339: Property 'value' does not exist on type 'EventTarget'.

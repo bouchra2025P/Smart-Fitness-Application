@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Email Verification</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #0a0a0a;
+            color: #fff;
+        }
+        input, button {
+            padding: 10px;
+            margin: 10px 0;
+            width: 100%;
+            font-size: 16px;
+        }
+        button {
+            background: #00d9ff;
+            color: #000;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #00b8d4;
+        }
+        #result {
+            margin-top: 20px;
+            padding: 20px;
+            background: #1a1a1a;
+            border-radius: 5px;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔐 Test Email Verification</h1>
+    
+    <div>
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="test@example.com" value="test@example.com">
+        
+        <button onclick="sendCode()">Send Verification Code</button>
+        
+        <label>Verification Code:</label>
+        <input type="text" id="code" placeholder="123456" maxlength="6">
+        
+        <button onclick="verifyCode()">Verify Code</button>
+    </div>
+    
+    <div id="result"></div>
+
+    <script>
+        const BACKEND_URL = 'http://localhost:9002';
+        
+        async function sendCode() {
+            const email = document.getElementById('email').value;
+            const resultDiv = document.getElementById('result');
+            
+            try {
+                resultDiv.textContent = 'Sending code...';
+                
+                const response = await fetch(`${BACKEND_URL}/send-code`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email })
+                });
+                
+                const data = await response.json();
+                
+                resultDiv.textContent = JSON.stringify(data, null, 2);
+                
+                if (data.devCode) {
+                    alert(`🔐 Code de développement: ${data.devCode}\n\nEntrez ce code dans le champ ci-dessus.`);
+                    document.getElementById('code').value = data.devCode;
+                }
+                
+            } catch (error) {
+                resultDiv.textContent = `Error: ${error.message}`;
+            }
+        }
+        
+        async function verifyCode() {
+            const email = document.getElementById('email').value;
+            const code = document.getElementById('code').value;
+            const resultDiv = document.getElementById('result');
+            
+            try {
+                resultDiv.textContent = 'Verifying code...';
+                
+                const response = await fetch(`${BACKEND_URL}/verify-code`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, code })
+                });
+                
+                const data = await response.json();
+                
+                resultDiv.textContent = JSON.stringify(data, null, 2);
+                
+                if (data.success) {
+                    alert('✅ Code vérifié avec succès !');
+                } else {
+                    alert('❌ ' + (data.error || 'Erreur de vérification'));
+                }
+                
+            } catch (error) {
+                resultDiv.textContent = `Error: ${error.message}`;
+            }
+        }
+    </script>
+</body>
+</html>

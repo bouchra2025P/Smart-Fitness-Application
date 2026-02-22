@@ -1,0 +1,11 @@
+{
+  "topicName": "HederaFit_Social",
+  "description": "Invitations et événements sociaux",
+  "schema": {
+    "type": "FRIEND_EVENT",
+    "event": "REQUEST | ACCEPT",
+    "from": "string",
+    "to": "string",
+    "timestamp": "number"
+  }
+}

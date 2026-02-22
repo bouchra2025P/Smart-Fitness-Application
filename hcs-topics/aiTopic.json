@@ -1,0 +1,14 @@
+{
+  "topicName": "HederaFit_AI",
+  "description": "Enregistrement décentralisé des analyses IA (plan sportif et nutrition)",
+  "schema": {
+    "type": "AI_PLAN",
+    "userID": "string",
+    "imc": "number",
+    "caloriesDaily": "number",
+    "program": "string",
+    "goal": "string",
+    "hash": "string",
+    "timestamp": "number"
+  }
+}

@@ -1,0 +1,8 @@
+﻿.next/types/app/(auth)/Login/page.ts(2,24): error TS2306: File 'C:/Users/HP/OneDrive - EDGE Business School/Bureau/hederafit/frontend/app/(auth)/Login/page.js' is not a module.
+.next/types/app/(auth)/Login/page.ts(5,29): error TS2306: File 'C:/Users/HP/OneDrive - EDGE Business School/Bureau/hederafit/frontend/app/(auth)/Login/page.js' is not a module.
+app/marketplace/page.tsx(25,33): error TS2554: Expected 1 arguments, but got 2.
+bluetooth/shoes.ts(10,19): error TS2304: Cannot find name 'BluetoothDevice'.
+bluetooth/shoes.ts(11,19): error TS2304: Cannot find name 'BluetoothRemoteGATTServer'.
+bluetooth/shoes.ts(14,35): error TS2339: Property 'bluetooth' does not exist on type 'Navigator'.
+components/bluetooth/ConnectShoes.tsx(26,22): error TS2339: Property 'bluetooth' does not exist on type 'Navigator'.
+lib/hedera/rewardEngine.ts(5,10): error TS2305: Module '"./tokens"' has no exported member 'getEvmAddress'.

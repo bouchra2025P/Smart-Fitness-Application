@@ -1,0 +1,8 @@
+{
+  "name": "Smart Fit Watch M2E",
+  "description": "Montre connectée compatible HederaFit",
+  "image": "ipfs://bafybeicdf45.../smartwatch.png",
+  "category": "electronics",
+  "price": 850,
+  "stock": 12
+}

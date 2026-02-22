@@ -1,0 +1,23 @@
+{
+  "name": "smart-contracts",
+  "version": "1.0.0",
+  "description": "Déploiement de smart contracts Hedera",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "deploy": "node scripts/deploy-all.js",
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@hashgraph/sdk": "^2.77.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "dotenv": "^17.2.3",
+    "hardhat": "^2.27.0",
+    "mocha": "^10.8.2"
+  }
+}

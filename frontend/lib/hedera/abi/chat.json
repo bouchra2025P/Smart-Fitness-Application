@@ -1,0 +1,18 @@
+[
+  {
+    "inputs": [
+      {
+        "name": "topic",
+        "type": "string"
+      },
+      {
+        "name": "msg",
+        "type": "string"
+      }
+    ],
+    "name": "sendMessage",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+]

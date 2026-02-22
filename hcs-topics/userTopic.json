@@ -1,0 +1,13 @@
+{
+  "topicName": "HederaFit_UserTopic",
+  "description": "Stockage décentralisé des utilisateurs HederaFit",
+  "schema": {
+    "type": "USER_REGISTER",
+    "emailHash": "string",
+    "hederaID": "string",
+    "weight": "number?",
+    "height": "number?",
+    "goal": "string?",
+    "timestamp": "number"
+  }
+}

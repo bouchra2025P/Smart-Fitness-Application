@@ -1,0 +1,31 @@
+[
+  {
+    "inputs": [
+      { "name": "emailHash", "type": "string" },
+      { "name": "hederaID", "type": "string" },
+      { "name": "weight", "type": "uint256" },
+      { "name": "height", "type": "uint256" },
+      { "name": "goal", "type": "string" }
+    ],
+    "name": "registerUser",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "name": "wallet", "type": "address" }
+    ],
+    "name": "users",
+    "outputs": [
+      { "type": "string" },
+      { "type": "string" },
+      { "type": "uint256" },
+      { "type": "uint256" },
+      { "type": "string" },
+      { "type": "bool" }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  }
+]

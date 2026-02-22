@@ -1,0 +1,15 @@
+{
+  "topicName": "HederaFit_ActivityTopic",
+  "description": "Enregistrement décentralisé des pas et mouvements des Smart Shoes",
+  "schema": {
+    "type": "ACTIVITY_EVENT",
+    "userID": "string",
+    "deviceHash": "string",
+    "steps": "number",
+    "distance": "number",
+    "calories": "number",
+    "toePrintCheck": "boolean",
+    "pressure": "number",
+    "timestamp": "number"
+  }
+}
