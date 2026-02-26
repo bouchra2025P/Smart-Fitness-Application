@@ -1,3 +1,8 @@
+.env
 node_modules/ 
 output.txt 
 output_test.txt 
+.DS_Store
+
+
+
